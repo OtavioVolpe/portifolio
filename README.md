@@ -4,7 +4,7 @@ Portfólio pessoal em desenvolvimento, construído em etapas pequenas e versiona
 
 ## Etapa 1
 
-Tela de apresentação responsiva, identidade escura com verde e link para o GitHub. Apresentação como desenvolvedor de software, sem limitar a uma área.
+Tela de apresentação responsiva e link para o GitHub. Apresentação como desenvolvedor de software, sem limitar a uma área.
 
 ## Etapa 2 — Projetos
 
@@ -39,7 +39,7 @@ Abra http://127.0.0.1:5173. Atualize o navegador após editar um arquivo. Encerr
 - `favicon.svg`: ícone da aba.
 - `scripts/dev.mjs`: servidor local; expõe apenas os arquivos da página.
 
-As fontes DM Sans e Space Grotesk vêm do Google Fonts. Sem conexão, a página usa fontes locais alternativas.
+A fonte Manrope vem do Google Fonts. Sem conexão, a página usa fontes do sistema.
 
 ## Próximas etapas
 
@@ -50,3 +50,7 @@ As fontes DM Sans e Space Grotesk vêm do Google Fonts. Sem conexão, a página 
 ## Fluxo de trabalho
 
 As alterações são preparadas e verificadas em pequenos lotes. O autor revisa e executa commit e push. O GitHub Pages publica automaticamente a branch `main` em https://otaviovolpe.github.io/portifolio/.
+
+## Novo visual
+
+Identidade escura com preto quente e dourado, cantos arredondados, menu em pílula, projetos em cards e tecnologias em etiquetas. Fonte Manrope.
