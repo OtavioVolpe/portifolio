@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#0f0e0d" />
-    <meta name="description" content="Otávio Volpe — desenvolvedor de software. Conheça meus projetos e minha forma de transformar ideias em experiências digitais." />
+    <meta name="description" content="Otávio Volpe — desenvolvedor de software na Assert Tech e estudante de Engenharia de Software. Experiência, projetos, tecnologias e formação." />
     <title>Otávio Volpe — Desenvolvedor de software</title>
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -20,9 +20,9 @@
       <header class="header">
         <a class="brand" href="./" aria-label="Otávio Volpe, início">otávio<span>.</span></a>
         <nav class="main-nav" aria-label="Navegação principal">
+          <a href="#experiencia">Experiência</a>
           <a href="#projetos">Projetos</a>
-          <a href="#tecnologias">Tecnologias</a>
-          <a href="#sobre">Sobre</a>
+          <a href="#formacao">Formação</a>
           <a href="#contato">Contato</a>
         </nav>
         <a class="github" href="https://github.com/OtavioVolpe" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
@@ -30,19 +30,64 @@
 
       <main id="conteudo">
         <section class="hero" aria-labelledby="titulo">
-          <p class="tag" data-reveal>Desenvolvedor de software</p>
+          <p class="tag" data-reveal>Desenvolvedor de software · Assert Tech</p>
           <h1 id="titulo">Otávio Volpe<span class="ponto">.</span></h1>
-          <p class="description" data-reveal style="--d: 3">Gosto de entender desafios, conectar ideias e construir experiências digitais. A curiosidade me leva além.</p>
+          <p class="description" data-reveal style="--d: 3">Desenvolvo e testo APIs, trabalho com bancos de dados e transformo ideias em produtos que funcionam de verdade.</p>
           <div class="hero-actions" data-reveal style="--d: 4">
-            <a class="button button-primary" href="#projetos">Ver projetos</a>
+            <a class="button button-primary" href="#experiencia">Ver experiência</a>
             <a class="button button-ghost" href="#contato">Falar comigo</a>
           </div>
+        </section>
+
+        <section class="about spotlight" data-reveal id="sobre" aria-labelledby="sobre-titulo">
+          <h2 id="sobre-titulo">Sobre mim<span>.</span></h2>
+          <div class="about-body">
+            <p class="about-lead">Desenvolvedor júnior e estudante de Engenharia de Software, aberto a diferentes áreas da tecnologia.</p>
+            <p>No dia a dia trabalho com bancos de dados e APIs: escrevo e otimizo consultas, faço importações de dados e testo cada integração antes de entregar. Antes do desenvolvimento, passei pelo e-commerce, onde aprendi a olhar para o negócio que existe por trás de cada sistema.</p>
+          </div>
+        </section>
+
+        <section class="experience" id="experiencia" aria-labelledby="experiencia-titulo">
+          <div class="section-heading" data-reveal>
+            <h2 id="experiencia-titulo">Experiência<span>.</span></h2>
+            <p>Onde trabalhei e o que faço no dia a dia.</p>
+          </div>
+          <ol class="timeline" data-reveal>
+            <li class="job" data-reveal>
+              <div class="job-period"><span class="chip chip-accent">Atual</span> jun/2026 — hoje</div>
+              <div class="job-body">
+                <h3>Desenvolvedor Júnior</h3>
+                <p class="job-company">Assert Tech</p>
+                <ul class="job-tasks">
+                  <li>Trabalho com bancos de dados, principalmente no back-end.</li>
+                  <li>Otimização de consultas do sistema.</li>
+                  <li>Importações de dados.</li>
+                  <li>Integração e testes de APIs com Postman.</li>
+                </ul>
+                <ul class="stack" aria-label="Tecnologias usadas">
+                  <li>JavaScript</li><li>MySQL</li><li>PostgreSQL</li><li>REST API</li><li>Postman</li>
+                </ul>
+              </div>
+            </li>
+            <li class="job" data-reveal>
+              <div class="job-period">2024 — jun/2026</div>
+              <div class="job-body">
+                <h3>Analista de E-commerce</h3>
+                <p class="job-company">Arruda Petshop</p>
+                <ul class="job-tasks">
+                  <li>Cadastro e atualização de produtos nas plataformas de venda online.</li>
+                  <li>Controle de pedidos, notas fiscais e acompanhamento de entregas.</li>
+                  <li>Criação de anúncios e apoio às campanhas de marketing digital.</li>
+                </ul>
+              </div>
+            </li>
+          </ol>
         </section>
 
         <section class="projects" id="projetos" aria-labelledby="projetos-titulo">
           <div class="section-heading" data-reveal>
             <h2 id="projetos-titulo">Projetos<span>.</span></h2>
-            <p>Do dia a dia à expressão criativa: dois projetos que estou construindo.</p>
+            <p>Produtos que criei e coloquei no ar.</p>
           </div>
           <div class="project-grid">
             <article class="project spotlight" data-reveal>
@@ -52,8 +97,12 @@
                   <h3>Dayvilo</h3>
                   <span class="chip chip-accent">Em evolução</span>
                 </div>
-                <p class="project-category">Organização pessoal</p>
-                <p>Um espaço para organizar a rotina, os treinos e as finanças, com áreas também para casa, alimentação e leitura. Cada parte do dia encontra seu lugar.</p>
+                <p class="project-category">Projeto pessoal · App web</p>
+                <p>App para organizar a rotina, os treinos, as finanças, a casa, a alimentação e a leitura em um só lugar.</p>
+                <p><strong>O que fiz:</strong> desenvolvi do começo ao fim — interface, API, banco de dados com migrações versionadas e publicação.</p>
+                <ul class="stack" aria-label="Tecnologias do Dayvilo">
+                  <li>React</li><li>Vite</li><li>Node.js</li><li>Express</li><li>MySQL</li>
+                </ul>
                 <a class="project-link" href="https://dayvilo.com.br/" target="_blank" rel="noopener noreferrer">Visitar Dayvilo <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
               </div>
             </article>
@@ -62,10 +111,14 @@
               <div class="project-body">
                 <div class="project-title">
                   <h3>J Araujo</h3>
-                  <span class="chip">Styling &amp; moda</span>
+                  <span class="chip">Freela</span>
                 </div>
-                <p class="project-category">Portfólio criativo</p>
-                <p>Portfólio de um stylist, fashion designer e rework artist. Uma apresentação visual dos seus trabalhos em shows e videoclipes, com espaço para sua identidade e contato.</p>
+                <p class="project-category">Portfólio criativo · Site</p>
+                <p>Portfólio de um stylist, fashion designer e rework artist, com seus trabalhos em shows e videoclipes.</p>
+                <p><strong>O que fiz:</strong> criei e publiquei o site, e faço as atualizações sempre que o cliente pede.</p>
+                <ul class="stack" aria-label="Tecnologias do J Araujo">
+                  <li>JavaScript</li><li>Vite</li><li>Tailwind CSS</li><li>Vercel</li>
+                </ul>
                 <a class="project-link" href="https://jaraujo.vercel.app/" target="_blank" rel="noopener noreferrer">Visitar portfólio <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
               </div>
             </article>
@@ -73,51 +126,84 @@
         </section>
 
         <section class="technologies" id="tecnologias" aria-labelledby="tecnologias-titulo">
-          <h2 id="tecnologias-titulo" data-reveal>Ferramentas que uso<span>.</span></h2>
-          <p data-reveal>Tecnologias, ferramentas e métodos que fazem parte do meu repertório para desenvolver aplicações, trabalhar com dados e organizar projetos.</p>
-          <ul class="skill-list" data-reveal aria-label="Tecnologias, ferramentas e métodos">
-            <li>Angular</li>
-            <li>CSS</li>
-            <li>Git</li>
-            <li>GitHub</li>
-            <li>HTML</li>
-            <li>Java</li>
-            <li>JavaScript</li>
-            <li>Kanban</li>
-            <li>Looker</li>
-            <li>MySQL</li>
-            <li>PostgreSQL</li>
-            <li>Power BI</li>
-            <li>Python</li>
-            <li>Quarkus</li>
-            <li>REST API</li>
-            <li>Scrum</li>
-            <li>Spring</li>
-            <li>TypeScript</li>
-          </ul>
+          <div class="section-heading" data-reveal>
+            <h2 id="tecnologias-titulo">Tecnologias<span>.</span></h2>
+            <p>O que uso para desenvolver, trabalhar com dados e organizar projetos.</p>
+          </div>
+          <div class="skill-groups">
+            <div class="skill-group spotlight" data-reveal>
+              <h3>Back-end e dados</h3>
+              <ul class="skill-list">
+                <li>Java</li><li>JavaScript</li><li>MySQL</li><li>Node.js</li><li>PostgreSQL</li><li>Postman</li><li>Python</li><li>Quarkus</li><li>REST API</li><li>Spring</li>
+              </ul>
+            </div>
+            <div class="skill-group spotlight" data-reveal style="--d: 1">
+              <h3>Front-end</h3>
+              <ul class="skill-list">
+                <li>Angular</li><li>CSS</li><li>HTML</li><li>React</li><li>TypeScript</li>
+              </ul>
+            </div>
+            <div class="skill-group spotlight" data-reveal style="--d: 2">
+              <h3>Análise de dados</h3>
+              <ul class="skill-list">
+                <li>Looker</li><li>Power BI</li>
+              </ul>
+            </div>
+            <div class="skill-group spotlight" data-reveal style="--d: 3">
+              <h3>Ferramentas e métodos</h3>
+              <ul class="skill-list">
+                <li>Git</li><li>GitHub</li><li>Kanban</li><li>Scrum</li>
+              </ul>
+            </div>
+          </div>
         </section>
 
-        <section class="about spotlight" data-reveal id="sobre" aria-labelledby="sobre-titulo">
-          <div class="about-heading">
-            <h2 id="sobre-titulo">Prazer, Otávio<span>.</span></h2>
-            <p class="about-lead">Gosto de conhecer pessoas, trocar ideias e construir coisas.</p>
+        <section class="education" id="formacao" aria-labelledby="formacao-titulo">
+          <div class="section-heading" data-reveal>
+            <h2 id="formacao-titulo">Formação<span>.</span></h2>
+            <p>Graduação, conquistas e cursos.</p>
           </div>
-          <div class="about-body">
-            <p>Sou desenvolvedor de software e estou aberto a explorar diferentes áreas da tecnologia. Hoje, essa vontade de construir aparece em projetos como o Dayvilo e o portfólio do J Araujo.</p>
-            <p>Fora do código, gosto de futebol, muay thai e de ouvir música. Também gosto de sair, conversar e conhecer gente nova. Esse lado faz parte de quem eu sou tanto quanto os projetos que você vê por aqui.</p>
+          <div class="education-grid">
+            <article class="edu-card spotlight" data-reveal>
+              <p class="edu-label">Graduação</p>
+              <h3>Engenharia de Software</h3>
+              <p>Centro Universitário das Faculdades Integradas de Ourinhos (Unifio)</p>
+              <p class="edu-meta">2024 — 2027</p>
+            </article>
+            <article class="edu-card edu-card-highlight spotlight" data-reveal style="--d: 1">
+              <p class="edu-label">Robótica · FLL</p>
+              <h3>Etapas estadual, nacional e mundial</h3>
+              <p>Pelo SESI Ourinhos, com o mundial na Hungria e na Turquia. Programação de robôs autônomos, estratégia para missões cronometradas, testes e depuração em equipe.</p>
+            </article>
+            <article class="edu-card spotlight" data-reveal style="--d: 2">
+              <p class="edu-label">Cursos</p>
+              <ul class="edu-list">
+                <li><span>Responsive Web Design</span><span class="edu-meta">freeCodeCamp · <span data-count="300">300</span> h</span></li>
+                <li><span>Looker Data Studio</span><span class="edu-meta">Udemy · <span data-count="15">15</span> h</span></li>
+                <li><span>Power BI Completo</span><span class="edu-meta">Udemy · <span data-count="10">10</span> h</span></li>
+              </ul>
+            </article>
+            <article class="edu-card spotlight" data-reveal style="--d: 3">
+              <p class="edu-label">Idiomas</p>
+              <ul class="edu-list">
+                <li><span>Português</span><span class="edu-meta">Nativo</span></li>
+                <li><span>Inglês</span><span class="edu-meta">Avançado</span></li>
+              </ul>
+            </article>
           </div>
         </section>
 
         <section class="contact spotlight" data-reveal id="contato" aria-labelledby="contato-titulo">
           <div class="contact-text">
             <h2 id="contato-titulo">Vamos conversar<span>?</span></h2>
-            <p>Tem um projeto em mente, uma oportunidade ou quer trocar uma ideia sobre tecnologia? Vou gostar de conhecer você.</p>
+            <p>Tem uma vaga, um projeto ou quer trocar uma ideia sobre tecnologia? Me chama.</p>
           </div>
           <div class="contact-actions">
             <a class="button button-primary contact-email" href="mailto:otavio2leal@gmail.com">otavio2leal@gmail.com</a>
             <div class="contact-links">
-              <a href="https://wa.me/5514998964378" target="_blank" rel="noopener noreferrer">WhatsApp<span class="sr-only"> (abre em nova aba)</span></a>
               <a href="https://www.linkedin.com/in/otavio-volpe/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr-only"> (abre em nova aba)</span></a>
+              <a href="https://wa.me/5514998964378" target="_blank" rel="noopener noreferrer">WhatsApp<span class="sr-only"> (abre em nova aba)</span></a>
+              <a href="https://github.com/OtavioVolpe" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (abre em nova aba)</span></a>
               <a href="https://www.instagram.com/otavio_volpe" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (abre em nova aba)</span></a>
             </div>
           </div>

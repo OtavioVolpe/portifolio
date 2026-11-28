@@ -99,3 +99,40 @@ if (!reduzirMovimento) {
     });
   }
 }
+
+if (!reduzirMovimento) {
+  // 6. Linha do tempo da experiência se desenha conforme a rolagem
+  const linhaDoTempo = document.querySelector('.timeline');
+  if (linhaDoTempo) {
+    const atualizarLinha = () => {
+      const caixa = linhaDoTempo.getBoundingClientRect();
+      const meioDaTela = window.innerHeight * 0.6;
+      const progresso = Math.min(1, Math.max(0, (meioDaTela - caixa.top) / caixa.height));
+      linhaDoTempo.style.setProperty('--progress', progresso.toFixed(3));
+    };
+    atualizarLinha();
+    window.addEventListener('scroll', atualizarLinha, { passive: true });
+    window.addEventListener('resize', atualizarLinha);
+  }
+
+  // 7. Números contam até o valor quando aparecem
+  const numeros = document.querySelectorAll('[data-count]');
+  const observadorNumeros = new IntersectionObserver((entradas) => {
+    entradas.forEach((entrada) => {
+      if (!entrada.isIntersecting) return;
+      observadorNumeros.unobserve(entrada.target);
+      const alvo = Number(entrada.target.dataset.count);
+      const inicio = performance.now();
+      const duracao = 1400;
+      const passo = (agora) => {
+        const t = Math.min(1, (agora - inicio) / duracao);
+        const suave = 1 - Math.pow(1 - t, 3);
+        entrada.target.textContent = Math.round(alvo * suave);
+        if (t < 1) requestAnimationFrame(passo);
+      };
+      entrada.target.textContent = '0';
+      requestAnimationFrame(passo);
+    });
+  }, { threshold: 0.6 });
+  numeros.forEach((numero) => observadorNumeros.observe(numero));
+}
