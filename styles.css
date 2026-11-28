@@ -195,9 +195,10 @@ section { scroll-margin-top: 96px; }
 .project-body strong { color: var(--text); font-weight: 600; }
 
 /* ---------- Tecnologias em grupos ---------- */
-.skill-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-.skill-group { display: flex; flex-direction: column; gap: 16px; padding: 28px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-card); }
-.skill-group h3 { font-size: 18px; font-weight: 700; letter-spacing: -0.02em; }
+.skill-groups { display: flex; flex-direction: column; padding: 8px 32px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-card); }
+.skill-group { display: grid; grid-template-columns: 240px 1fr; align-items: center; gap: 24px; padding: 22px 0; border-top: 1px solid var(--line); }
+.skill-group:first-child { border-top: 0; }
+.skill-group h3 { font-size: 16px; font-weight: 700; letter-spacing: -0.01em; color: var(--muted); }
 
 /* ---------- Formação ---------- */
 .education { padding: 0 0 96px; }
@@ -206,7 +207,7 @@ section { scroll-margin-top: 96px; }
 .edu-card h3 { font-size: 22px; font-weight: 700; }
 .edu-card p { margin: 0; color: var(--muted); line-height: 1.65; }
 .edu-card .edu-label { color: var(--gold); font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
-.edu-card-highlight { border-color: rgba(205, 184, 142, .35); }
+
 .edu-meta { color: var(--muted); font-size: 14px; }
 .edu-list { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-direction: column; }
 .edu-list li { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid var(--line); font-weight: 600; }
@@ -220,8 +221,10 @@ section { scroll-margin-top: 96px; }
 @media (max-width: 700px) {
   .job { grid-template-columns: 1fr; gap: 12px; padding: 24px 0; }
   .job-period { padding-top: 0; }
-  .skill-groups, .education-grid { grid-template-columns: 1fr; }
-  .skill-group, .edu-card { padding: 22px 20px; border-radius: 20px; }
+  .education-grid { grid-template-columns: 1fr; }
+  .skill-groups { padding: 4px 20px; border-radius: 20px; }
+  .skill-group { grid-template-columns: 1fr; gap: 12px; padding: 20px 0; }
+  .edu-card { padding: 22px 20px; border-radius: 20px; }
   .edu-list li { flex-direction: column; gap: 2px; }
 }
 
@@ -239,9 +242,9 @@ section { scroll-margin-top: 96px; }
 .stack li { transition: translate .25s var(--ease-out), background-color .25s; }
 .stack li:hover { translate: 0 -2px; background: #2e2a25; }
 
-/* Borda dourada girando no card de destaque */
+/* Borda dourada girando na etiqueta do topo */
 @property --angulo { syntax: '<angle>'; initial-value: 0deg; inherits: false; }
-.motion .edu-card-highlight { border-color: transparent; background: linear-gradient(var(--surface), var(--surface)) padding-box, conic-gradient(from var(--angulo), var(--line) 0deg, var(--line) 250deg, var(--gold) 310deg, var(--line) 360deg) border-box; animation: girar-borda 6s linear infinite; }
+.motion .tag-glow { border-color: transparent; background: linear-gradient(var(--bg), var(--bg)) padding-box, conic-gradient(from var(--angulo), var(--line) 0deg, var(--line) 250deg, var(--gold) 310deg, var(--line) 360deg) border-box; animation: girar-borda 6s linear infinite; }
 @keyframes girar-borda { to { --angulo: 360deg; } }
 
 @media (max-width: 700px) {
@@ -249,5 +252,5 @@ section { scroll-margin-top: 96px; }
   .job::before { left: -24px; top: 30px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .edu-card-highlight { animation: none; }
+  .tag-glow { animation: none; }
 }
