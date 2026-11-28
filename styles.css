@@ -260,3 +260,12 @@ section { scroll-margin-top: 96px; }
   .contact-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; }
   .contact-links a { padding: 12px 8px; text-align: center; border: 1px solid var(--line); border-radius: var(--radius-pill); }
 }
+
+/* Botão de baixar currículo */
+.button-download { gap: 10px; }
+.button-download svg { transition: translate .25s var(--ease-out); }
+.button-download:hover svg { translate: 0 2px; }
+.contact-actions .button-download { width: 100%; }
+@media (min-width: 701px) {
+  .contact-actions .button-download, .contact-actions .contact-email { width: auto; align-self: stretch; }
+}
