@@ -11,6 +11,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" />
     <link rel="stylesheet" href="./styles.css" />
+    <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');</script>
+    <script src="./scripts/motion.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -28,22 +30,22 @@
 
       <main id="conteudo">
         <section class="hero" aria-labelledby="titulo">
-          <p class="tag">Desenvolvedor de software</p>
-          <h1 id="titulo">Otávio Volpe<span>.</span></h1>
-          <p class="description">Gosto de entender desafios, conectar ideias e construir experiências digitais. A curiosidade me leva além.</p>
-          <div class="hero-actions">
+          <p class="tag" data-reveal>Desenvolvedor de software</p>
+          <h1 id="titulo">Otávio Volpe<span class="ponto">.</span></h1>
+          <p class="description" data-reveal style="--d: 3">Gosto de entender desafios, conectar ideias e construir experiências digitais. A curiosidade me leva além.</p>
+          <div class="hero-actions" data-reveal style="--d: 4">
             <a class="button button-primary" href="#projetos">Ver projetos</a>
             <a class="button button-ghost" href="#contato">Falar comigo</a>
           </div>
         </section>
 
         <section class="projects" id="projetos" aria-labelledby="projetos-titulo">
-          <div class="section-heading">
+          <div class="section-heading" data-reveal>
             <h2 id="projetos-titulo">Projetos<span>.</span></h2>
             <p>Do dia a dia à expressão criativa: dois projetos que estou construindo.</p>
           </div>
           <div class="project-grid">
-            <article class="project">
+            <article class="project spotlight" data-reveal>
               <div class="project-image"><img src="./assets/dayvilo.png" alt="Página inicial do Dayvilo, com apresentação e exemplo de uma rotina diária." width="1265" height="712" loading="lazy" decoding="async" /></div>
               <div class="project-body">
                 <div class="project-title">
@@ -55,7 +57,7 @@
                 <a class="project-link" href="https://dayvilo.com.br/" target="_blank" rel="noopener noreferrer">Visitar Dayvilo <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
               </div>
             </article>
-            <article class="project">
+            <article class="project spotlight" data-reveal>
               <div class="project-image"><img src="./assets/jaraujo.png" alt="Página inicial do portfólio de J Araujo, com seu nome em destaque sobre fundo escuro." width="1265" height="712" loading="lazy" decoding="async" /></div>
               <div class="project-body">
                 <div class="project-title">
@@ -71,9 +73,9 @@
         </section>
 
         <section class="technologies" id="tecnologias" aria-labelledby="tecnologias-titulo">
-          <h2 id="tecnologias-titulo">Ferramentas que uso<span>.</span></h2>
-          <p>Tecnologias, ferramentas e métodos que fazem parte do meu repertório para desenvolver aplicações, trabalhar com dados e organizar projetos.</p>
-          <ul class="skill-list" aria-label="Tecnologias, ferramentas e métodos">
+          <h2 id="tecnologias-titulo" data-reveal>Ferramentas que uso<span>.</span></h2>
+          <p data-reveal>Tecnologias, ferramentas e métodos que fazem parte do meu repertório para desenvolver aplicações, trabalhar com dados e organizar projetos.</p>
+          <ul class="skill-list" data-reveal aria-label="Tecnologias, ferramentas e métodos">
             <li>Angular</li>
             <li>CSS</li>
             <li>Git</li>
@@ -95,7 +97,7 @@
           </ul>
         </section>
 
-        <section class="about" id="sobre" aria-labelledby="sobre-titulo">
+        <section class="about spotlight" data-reveal id="sobre" aria-labelledby="sobre-titulo">
           <div class="about-heading">
             <h2 id="sobre-titulo">Prazer, Otávio<span>.</span></h2>
             <p class="about-lead">Gosto de conhecer pessoas, trocar ideias e construir coisas.</p>
@@ -106,7 +108,7 @@
           </div>
         </section>
 
-        <section class="contact" id="contato" aria-labelledby="contato-titulo">
+        <section class="contact spotlight" data-reveal id="contato" aria-labelledby="contato-titulo">
           <div class="contact-text">
             <h2 id="contato-titulo">Vamos conversar<span>?</span></h2>
             <p>Tem um projeto em mente, uma oportunidade ou quer trocar uma ideia sobre tecnologia? Vou gostar de conhecer você.</p>

@@ -12,6 +12,7 @@ const routes = new Map([
   ['/index.html', ['index.html', 'text/html; charset=utf-8']],
   ['/styles.css', ['styles.css', 'text/css; charset=utf-8']],
   ['/favicon.svg', ['favicon.svg', 'image/svg+xml']],
+  ['/scripts/motion.js', ['scripts/motion.js', 'text/javascript; charset=utf-8']],
 ]);
 const server = createServer(async (req, res) => {
   const route = routes.get(new URL(req.url, 'http://localhost').pathname);
